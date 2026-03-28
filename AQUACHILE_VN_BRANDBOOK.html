@@ -1,0 +1,1421 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AquaChile Vietnam Brandbook — Draft v3.0</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --salmon: #E07045;
+  --salmon-light: #F5A07A;
+  --salmon-dark: #C05830;
+  --black: #1A1A1A;
+  --white: #FFFFFF;
+  --blue: #2B5F8F;
+  --cream: #FFF8F0;
+  --gray-50: #FAFAFA;
+  --gray-100: #F4F4F4;
+  --gray-200: #E8E8E8;
+  --gray-400: #AAAAAA;
+  --gray-600: #666666;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--gray-100);
+  color: var(--black);
+  line-height: 1.65;
+  font-size: 15px;
+}
+
+/* ── NAV ── */
+nav {
+  position: sticky; top: 0; z-index: 100;
+  background: var(--black);
+  padding: 0 24px;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 52px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+}
+.nav-brand { color: var(--salmon); font-weight: 800; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; }
+.nav-links { display: flex; gap: 4px; flex-wrap: wrap; }
+.nav-links a {
+  color: var(--gray-400); font-size: 11px; font-weight: 500;
+  padding: 4px 8px; border-radius: 4px; text-decoration: none;
+  letter-spacing: 0.05em; transition: all 0.15s;
+}
+.nav-links a:hover { color: var(--white); background: rgba(255,255,255,0.1); }
+.nav-pill {
+  background: var(--salmon); color: var(--white);
+  font-size: 10px; font-weight: 700; padding: 3px 8px;
+  border-radius: 99px; letter-spacing: 0.08em;
+}
+
+/* ── SLIDE WRAPPER ── */
+.slide {
+  background: var(--white);
+  margin: 24px auto;
+  max-width: 960px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+}
+.slide-cream { background: var(--cream); }
+
+/* ── SLIDE HEADER ── */
+.slide-header {
+  padding: 28px 40px 20px;
+  border-bottom: 1px solid var(--gray-200);
+  display: flex; align-items: flex-start; gap: 16px;
+}
+.slide-num {
+  background: var(--salmon); color: var(--white);
+  font-size: 11px; font-weight: 800;
+  padding: 4px 10px; border-radius: 6px;
+  letter-spacing: 0.1em; white-space: nowrap; margin-top: 3px;
+}
+.slide-section-tag {
+  font-size: 10px; font-weight: 700; color: var(--salmon);
+  letter-spacing: 0.15em; text-transform: uppercase;
+  display: block; margin-bottom: 4px;
+}
+.slide-title { font-size: 13px; font-weight: 600; color: var(--gray-600); letter-spacing: 0.08em; text-transform: uppercase; }
+.slide-headline-vi { font-size: 22px; font-weight: 800; color: var(--black); line-height: 1.3; margin-top: 4px; }
+.slide-headline-en { font-size: 15px; font-weight: 400; color: var(--gray-600); font-style: italic; margin-top: 4px; }
+
+/* ── SLIDE BODY ── */
+.slide-body { padding: 32px 40px; }
+
+/* ── BILINGUAL ── */
+.bi {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 0;
+  border: 1px solid var(--gray-200); border-radius: 10px; overflow: hidden;
+}
+.bi-vi { padding: 24px; border-right: 1px solid var(--gray-200); background: var(--white); }
+.bi-en { padding: 24px; background: var(--gray-50); }
+.lang-tag {
+  display: inline-block; font-size: 10px; font-weight: 800;
+  letter-spacing: 0.12em; padding: 2px 8px; border-radius: 4px;
+  margin-bottom: 12px;
+}
+.lang-tag.vi { background: var(--salmon); color: var(--white); }
+.lang-tag.en { background: var(--black); color: var(--white); }
+
+/* ── TYPOGRAPHY ── */
+h1 { font-size: 42px; font-weight: 900; line-height: 1.15; }
+h2 { font-size: 26px; font-weight: 800; line-height: 1.3; }
+h3 { font-size: 18px; font-weight: 700; line-height: 1.35; margin-bottom: 8px; }
+h4 { font-size: 14px; font-weight: 700; color: var(--salmon); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 6px; }
+p { margin-bottom: 12px; }
+p:last-child { margin-bottom: 0; }
+strong { font-weight: 700; }
+em { font-style: italic; }
+blockquote {
+  border-left: 3px solid var(--salmon);
+  padding: 12px 18px; margin: 16px 0;
+  background: var(--cream); border-radius: 0 8px 8px 0;
+  font-style: italic; color: var(--black);
+}
+blockquote p { margin-bottom: 0; }
+ul { padding-left: 20px; margin-bottom: 12px; }
+li { margin-bottom: 6px; }
+.arrow-list { list-style: none; padding-left: 0; }
+.arrow-list li { padding-left: 20px; position: relative; margin-bottom: 6px; }
+.arrow-list li::before { content: '→'; position: absolute; left: 0; color: var(--salmon); font-weight: 700; }
+
+/* ── DIVIDERS ── */
+.section-break {
+  max-width: 960px; margin: 40px auto 8px;
+  padding: 12px 24px;
+  background: var(--black); border-radius: 8px;
+  display: flex; align-items: center; gap: 12px;
+}
+.section-break-num { font-size: 11px; font-weight: 800; color: var(--salmon); letter-spacing: 0.15em; }
+.section-break-title { font-size: 12px; font-weight: 700; color: var(--white); letter-spacing: 0.1em; text-transform: uppercase; }
+.section-break-sub { font-size: 10px; color: var(--gray-400); margin-left: auto; }
+
+hr { border: none; border-top: 1px solid var(--gray-200); margin: 24px 0; }
+
+/* ── CARDS ── */
+.card-grid { display: grid; gap: 16px; }
+.card-grid-2 { grid-template-columns: 1fr 1fr; }
+.card-grid-3 { grid-template-columns: 1fr 1fr 1fr; }
+.card {
+  background: var(--gray-50); border: 1px solid var(--gray-200);
+  border-radius: 10px; padding: 20px;
+}
+.card-primary { background: var(--cream); border-color: var(--salmon-light); }
+.card .card-tag {
+  font-size: 10px; font-weight: 800; color: var(--salmon);
+  text-transform: uppercase; letter-spacing: 0.1em;
+  display: block; margin-bottom: 8px;
+}
+.card h3 { font-size: 16px; margin-bottom: 6px; }
+.card p { font-size: 13px; color: var(--gray-600); margin-bottom: 0; }
+
+/* ── CONSUMER GROUPS ── */
+.consumer-group {
+  border: 1px solid var(--gray-200); border-radius: 10px; overflow: hidden; margin-bottom: 16px;
+}
+.consumer-group:last-child { margin-bottom: 0; }
+.consumer-group-header {
+  background: var(--salmon); color: var(--white);
+  padding: 12px 20px; font-weight: 800; font-size: 13px; letter-spacing: 0.05em;
+}
+.consumer-group-body { padding: 16px 20px; background: var(--white); }
+.consumer-demographics { font-size: 12px; color: var(--gray-600); margin-bottom: 10px; }
+.consumer-wants { color: #1A7A4A; font-weight: 600; font-size: 13px; margin-bottom: 4px; }
+.consumer-fears { color: #C0392B; font-weight: 600; font-size: 13px; }
+
+/* ── TABLES ── */
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th { background: var(--black); color: var(--white); padding: 10px 14px; text-align: left; font-weight: 600; font-size: 11px; letter-spacing: 0.06em; }
+td { padding: 10px 14px; border-bottom: 1px solid var(--gray-200); vertical-align: top; }
+tr:last-child td { border-bottom: none; }
+tr:nth-child(even) td { background: var(--gray-50); }
+.no-td { color: #C0392B; }
+.yes-td { color: #1A7A4A; }
+
+/* ── COMPASS ── */
+.compass-wrap { display: flex; justify-content: center; padding: 24px 0; }
+.compass {
+  position: relative; width: 320px; height: 320px;
+}
+.compass-center {
+  position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
+  width: 80px; height: 80px; border-radius: 50%;
+  background: var(--salmon); display: flex; align-items: center; justify-content: center;
+  font-weight: 900; font-size: 11px; color: var(--white);
+  text-align: center; line-height: 1.2; letter-spacing: 0.05em;
+  z-index: 2;
+}
+.compass-axis-h, .compass-axis-v {
+  position: absolute; background: var(--gray-200);
+}
+.compass-axis-h { top: 50%; left: 0; right: 0; height: 2px; transform: translateY(-50%); }
+.compass-axis-v { left: 50%; top: 0; bottom: 0; width: 2px; transform: translateX(-50%); }
+.compass-point {
+  position: absolute; text-align: center;
+  font-size: 11px; font-weight: 800; line-height: 1.25;
+  text-transform: uppercase; letter-spacing: 0.05em;
+}
+.compass-point.top { top: 0; left: 50%; transform: translateX(-50%); color: var(--salmon); }
+.compass-point.bottom { bottom: 0; left: 50%; transform: translateX(-50%); color: var(--salmon); }
+.compass-point.left { left: 0; top: 50%; transform: translateY(-50%); color: var(--black); }
+.compass-point.right { right: 0; top: 50%; transform: translateY(-50%); color: var(--black); }
+.compass-label-sub { font-size: 9px; color: var(--gray-600); font-weight: 400; text-transform: none; letter-spacing: 0; display: block; }
+
+/* ── WRONG/RIGHT ── */
+.wr-pair { margin-bottom: 20px; }
+.wr-pair h4 { margin-bottom: 10px; }
+.wr-item { display: flex; gap: 10px; margin-bottom: 8px; padding: 10px 14px; border-radius: 8px; font-size: 13px; font-style: italic; }
+.wr-wrong { background: #FFF0EE; border-left: 3px solid #C0392B; }
+.wr-right { background: #EEFBF3; border-left: 3px solid #1A7A4A; }
+.wr-icon { font-weight: 900; flex-shrink: 0; }
+.wr-wrong .wr-icon { color: #C0392B; }
+.wr-right .wr-icon { color: #1A7A4A; }
+
+/* ── COLOR SWATCHES ── */
+.color-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-bottom: 24px; }
+.swatch { border-radius: 10px; overflow: hidden; border: 1px solid var(--gray-200); }
+.swatch-color { height: 64px; }
+.swatch-info { padding: 10px 12px; background: var(--white); }
+.swatch-name { font-weight: 700; font-size: 12px; display: block; }
+.swatch-hex { font-size: 10px; color: var(--gray-600); font-family: monospace; }
+.swatch-badge { font-size: 9px; font-weight: 800; color: var(--salmon); text-transform: uppercase; letter-spacing: 0.08em; display: block; margin-top: 4px; }
+
+/* ── PACKAGING TIERS ── */
+.tier-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+.tier {
+  border-radius: 10px; overflow: hidden;
+  border: 2px solid var(--gray-200);
+}
+.tier-premium { border-color: var(--black); }
+.tier-family { border-color: var(--salmon); }
+.tier-kids { border-color: var(--salmon-light); }
+.tier-header { padding: 14px 16px; font-weight: 800; font-size: 13px; color: var(--white); }
+.tier-premium .tier-header { background: var(--black); }
+.tier-family .tier-header { background: var(--salmon); }
+.tier-kids .tier-header { background: var(--salmon-light); }
+.tier-body { padding: 16px; background: var(--white); font-size: 13px; }
+.tier-body p { margin-bottom: 8px; }
+
+/* ── POS ITEMS ── */
+.pos-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.pos-item { border: 1px solid var(--gray-200); border-radius: 10px; overflow: hidden; }
+.pos-item-header { background: var(--salmon); color: var(--white); padding: 10px 16px; font-weight: 800; font-size: 12px; letter-spacing: 0.05em; }
+.pos-item-body { padding: 16px; font-size: 13px; }
+.pos-item-body ul { font-size: 12px; color: var(--gray-600); }
+
+/* ── ROADMAP TABLE ── */
+.roadmap-table th:first-child { width: 48px; text-align: center; }
+.roadmap-table td:first-child { text-align: center; font-weight: 800; color: var(--salmon); font-size: 16px; }
+
+/* ── COVER ── */
+.cover-slide {
+  background: linear-gradient(135deg, var(--black) 0%, #2A1810 50%, #1A1A1A 100%);
+  min-height: 480px;
+  display: flex; flex-direction: column; justify-content: flex-end;
+  padding: 48px;
+  position: relative; overflow: hidden;
+}
+.cover-slide::before {
+  content: ''; position: absolute; top: -80px; right: -80px;
+  width: 400px; height: 400px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(224,112,69,0.25) 0%, transparent 70%);
+}
+.cover-eyebrow { font-size: 11px; font-weight: 700; color: var(--salmon); letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 16px; }
+.cover-title { font-size: 52px; font-weight: 900; color: var(--white); line-height: 1.1; margin-bottom: 8px; }
+.cover-title span { color: var(--salmon); }
+.cover-sub { font-size: 16px; color: rgba(255,255,255,0.5); margin-bottom: 24px; }
+.cover-meta { display: flex; gap: 24px; flex-wrap: wrap; }
+.cover-meta-item { font-size: 11px; color: rgba(255,255,255,0.4); letter-spacing: 0.05em; }
+.cover-meta-item strong { color: rgba(255,255,255,0.7); }
+.cover-draft-badge {
+  position: absolute; top: 24px; right: 24px;
+  background: rgba(224,112,69,0.2); border: 1px solid var(--salmon);
+  color: var(--salmon); font-size: 11px; font-weight: 700;
+  padding: 4px 12px; border-radius: 99px; letter-spacing: 0.1em;
+}
+
+/* ── CONCEPT SLIDE ── */
+.concept-headline {
+  font-size: 28px; font-weight: 900; line-height: 1.3;
+  color: var(--black); text-align: center;
+  padding: 32px 0 24px;
+}
+.concept-headline em { color: var(--salmon); font-style: normal; }
+
+/* ── FOOTER ── */
+footer {
+  max-width: 960px; margin: 0 auto 40px;
+  padding: 24px 40px;
+  background: var(--black); border-radius: 12px;
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 12px;
+}
+.footer-brand { color: var(--salmon); font-weight: 800; font-size: 14px; letter-spacing: 0.1em; }
+.footer-meta { font-size: 11px; color: var(--gray-400); }
+.footer-draft { background: rgba(224,112,69,0.15); border: 1px solid rgba(224,112,69,0.3); color: var(--salmon); font-size: 10px; font-weight: 700; padding: 3px 10px; border-radius: 99px; letter-spacing: 0.08em; }
+
+/* ── ILLUSTRATION SYSTEM ── */
+.icon-groups { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.icon-group { border: 1px solid var(--gray-200); border-radius: 10px; overflow: hidden; }
+.icon-group-header { background: var(--gray-100); padding: 10px 16px; font-weight: 700; font-size: 12px; border-bottom: 1px solid var(--gray-200); }
+.icon-group-header span { color: var(--salmon); }
+.icon-group-body { padding: 12px 16px; font-size: 12px; color: var(--gray-600); line-height: 1.7; }
+
+/* ── PERSONALITY ── */
+.personality-cards { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+.p-card { border-radius: 10px; overflow: hidden; border: 1px solid var(--gray-200); }
+.p-card-header { background: var(--salmon); color: var(--white); padding: 14px 18px; }
+.p-card-header h3 { font-size: 16px; margin-bottom: 2px; }
+.p-card-header .p-sub { font-size: 11px; opacity: 0.8; }
+.p-card-body { padding: 16px 18px; font-size: 13px; }
+.p-card-vn { background: var(--cream); border-top: 1px solid var(--gray-200); padding: 12px 18px; font-size: 12px; color: var(--salmon-dark); border-radius: 0 0 10px 10px; }
+.p-card-vn strong { font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; display: block; margin-bottom: 4px; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 720px) {
+  .slide { margin: 12px; border-radius: 8px; }
+  .slide-body { padding: 20px; }
+  .slide-header { padding: 16px 20px 14px; }
+  .bi { grid-template-columns: 1fr; }
+  .bi-vi { border-right: none; border-bottom: 1px solid var(--gray-200); }
+  .card-grid-2, .card-grid-3, .tier-grid, .pos-grid, .personality-cards, .icon-groups { grid-template-columns: 1fr; }
+  .color-grid { grid-template-columns: repeat(3, 1fr); }
+  .cover-title { font-size: 32px; }
+  .compass { width: 260px; height: 260px; }
+  nav { height: auto; flex-wrap: wrap; padding: 10px 16px; gap: 8px; }
+  .nav-links { gap: 2px; }
+  .section-break { flex-wrap: wrap; }
+  .section-break-sub { margin-left: 0; }
+}
+</style>
+</head>
+<body>
+
+<!-- ══ NAV ══ -->
+<nav>
+  <a href="#s01" class="nav-brand">AQUACHILE VN</a>
+  <div class="nav-links">
+    <a href="#preamble">Mở đầu</a>
+    <a href="#brand-strategy">Brand Strategy</a>
+    <a href="#visual">Visual System</a>
+    <a href="#packaging">Packaging</a>
+    <a href="#applications">Applications</a>
+    <span class="nav-pill">DRAFT v3.0</span>
+  </div>
+</nav>
+
+<!-- ══ S01 — COVER ══ -->
+<div style="max-width:960px;margin:24px auto 0;">
+  <div id="s01" class="cover-slide" style="border-radius:12px;">
+    <div class="cover-draft-badge">INTERNAL DRAFT · CHƯA BEAUTIFY</div>
+    <div class="cover-eyebrow">AquaChile Vietnam</div>
+    <div class="cover-title">Brand<span>book</span></div>
+    <div class="cover-sub">Phiên bản Việt Nam · Vietnam Edition</div>
+    <div class="cover-meta">
+      <div class="cover-meta-item"><strong>Version</strong> Draft v3.0</div>
+      <div class="cover-meta-item"><strong>Ngôn ngữ</strong> Song ngữ Việt – English</div>
+      <div class="cover-meta-item"><strong>Tháng</strong> 3/2026</div>
+      <div class="cover-meta-item"><strong>Slides</strong> 18 nội dung</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ PREAMBLE DIVIDER ══ -->
+<div id="preamble" class="section-break">
+  <span class="section-break-num">PREAMBLE</span>
+  <span class="section-break-title">Brief · Consumers · Insight · Concept</span>
+  <span class="section-break-sub">S01 – S05</span>
+</div>
+
+<!-- ══ S02 — BRIEF + OBJECTIVE ══ -->
+<section id="s02" class="slide">
+  <div class="slide-header">
+    <span class="slide-num">02</span>
+    <div>
+      <span class="slide-section-tag">Preamble</span>
+      <div class="slide-title">BRIEF AND OBJECTIVE</div>
+    </div>
+  </div>
+  <div class="slide-body">
+    <div class="bi">
+      <div class="bi-vi">
+        <span class="lang-tag vi">VI</span>
+        <p>AquaChile đã có <strong>Global Brandbook</strong> (nền tảng nhận diện) và <strong>Japan Brandbook</strong> (localize thành công). Việt Nam là thị trường tiếp theo — cần cách tiếp cận riêng vì người Việt <strong>có cách nghĩ, cách ăn, cách yêu thương khác.</strong></p>
+        <p>Brandbook này không xây lại từ đầu — <strong>giữ 90% hệ thống global</strong>, <strong>nội địa hoá 10% có chủ đích</strong> — đúng chỗ, đúng lý do.</p>
+        <p><strong>Objective:</strong> Tạo guideline thống nhất cho communication, visual và content của AquaChile tại Việt Nam — đủ rõ để bất kỳ team hay agency nào cũng execute đúng hướng.</p>
+      </div>
+      <div class="bi-en">
+        <span class="lang-tag en">EN</span>
+        <p>AquaChile already has a <strong>Global Brandbook</strong> and a successful <strong>Japan Brandbook</strong>. Vietnam is next — and requires its own approach because Vietnamese consumers <strong>think, eat, and express care differently.</strong></p>
+        <p>This brandbook doesn't start from scratch — <strong>keeps 90% of the global system</strong>, <strong>purposefully localizes 10%</strong> — in the right places, for the right reasons.</p>
+        <p><strong>Objective:</strong> Create a unified guideline for AquaChile's communication, visual, and content in Vietnam — clear enough for any team or agency to execute consistently.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ S03 — CONSUMERS ══ -->
+<section id="s03" class="slide">
+  <div class="slide-header">
+    <span class="slide-num">03</span>
+    <div>
+      <span class="slide-section-tag">Preamble</span>
+      <div class="slide-headline-vi">HIỂU VỀ NGƯỜI TIÊU DÙNG VIỆT NAM</div>
+      <div class="slide-headline-en">UNDERSTANDING VIETNAMESE CONSUMERS</div>
+    </div>
+  </div>
+  <div class="slide-body">
+    <div class="bi" style="margin-bottom:24px;">
+      <div class="bi-vi">
+        <span class="lang-tag vi">VI</span>
+        <p>Cá hồi không phải thực phẩm đại trà — đây là lựa chọn của người đã quyết định <strong>ưu tiên chất lượng</strong> cho bản thân và gia đình.</p>
+      </div>
+      <div class="bi-en">
+        <span class="lang-tag en">EN</span>
+        <p>Salmon isn't a mass-market product — it belongs to people who've chosen to <strong>prioritize quality</strong> for themselves and their families.</p>
+      </div>
+    </div>
+
+    <h4 style="margin-bottom:16px;">PRIMARY — HAI NHÓM CHÍNH · TWO PRIMARY SEGMENTS</h4>
+    <div class="bi">
+      <div class="bi-vi">
+        <span class="lang-tag vi">VI</span>
+        <div class="consumer-group">
+          <div class="consumer-group-header">NHÓM A — Gia đình đô thị thu nhập cao <em style="font-weight:400;opacity:0.8;">(Core Premium Family)</em></div>
+          <div class="consumer-group-body">
+            <p class="consumer-demographics">28–45 tuổi · Dual-income · Có con nhỏ · Hà Nội / TP.HCM / Đà Nẵng · Thu nhập từ 30tr VND/tháng/hộ</p>
+            <p class="consumer-wants">→ Muốn: Thực phẩm xứng với mức sống — ngon, sạch, tin được nguồn gốc</p>
+            <p class="consumer-fears">→ Sợ: Mua nhầm hàng kém chất, tốn tiền mà không an toàn</p>
+          </div>
+        </div>
+        <div class="consumer-group">
+          <div class="consumer-group-header">NHÓM C — Mẹ ưu tiên sức khoẻ &amp; dinh dưỡng <em style="font-weight:400;opacity:0.8;">(Health &amp; Kids Focused)</em></div>
+          <div class="consumer-group-body">
+            <p class="consumer-demographics">28–42 tuổi · Người quyết định mua thực phẩm · Con từ 6 tháng – 10 tuổi · Hay ở hội nhóm mẹ bỉm sữa</p>
+            <p class="consumer-wants">→ Muốn: Cho con đủ Omega-3/DHA mà không tốn nhiều thời gian chuẩn bị</p>
+            <p class="consumer-fears">→ Sợ: Thực phẩm không an toàn cho con, con không chịu ăn, cá tanh</p>
+          </div>
+        </div>
+      </div>
+      <div class="bi-en">
+        <span class="lang-tag en">EN</span>
+        <div class="consumer-group">
+          <div class="consumer-group-header">GROUP A — High-income urban family <em style="font-weight:400;opacity:0.8;">(Core Premium Family)</em></div>
+          <div class="consumer-group-body">
+            <p class="consumer-demographics">28–45 · Dual-income · Young children · Hanoi / HCMC / Da Nang · Household income 30M+ VND/month</p>
+            <p class="consumer-wants">→ Want: Food that matches their lifestyle — good, clean, traceable origin</p>
+            <p class="consumer-fears">→ Fear: Buying low-quality products, wasting money on something unsafe</p>
+          </div>
+        </div>
+        <div class="consumer-group">
+          <div class="consumer-group-header">GROUP C — Health &amp; nutrition-focused mothers <em style="font-weight:400;opacity:0.8;">(Health &amp; Kids Focused)</em></div>
+          <div class="consumer-group-body">
+            <p class="consumer-demographics">28–42 · Primary food decision-maker · Children 6 months–10 years · Active in parenting communities</p>
+            <p class="consumer-wants">→ Want: Enough Omega-3/DHA for their child without spending hours in the kitchen</p>
+            <p class="consumer-fears">→ Fear: Unsafe food for children, kids refusing to eat, fishy smell</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ S04 — INSIGHT ══ -->
+<section id="s04" class="slide">
+  <div class="slide-header">
+    <span class="slide-num">04</span>
+    <div>
+      <span class="slide-section-tag">Preamble</span>
+      <div class="slide-headline-vi">CÁCH NGƯỜI VIỆT ĂN CÁ HỒI</div>
+      <div class="slide-headline-en">HOW VIETNAMESE PEOPLE EAT SALMON</div>
+    </div>
+  </div>
+  <div class="slide-body">
+    <div class="bi" style="margin-bottom:24px;">
+      <div class="bi-vi">
+        <span class="lang-tag vi">VI</span>
+        <h4>ĐIỀU QUAN TRỌNG KHÔNG NẰM Ở 'HÔM NAY ĂN GÌ' MÀ LÀ ĐẰNG SAU ĐÓ</h4>
+        <blockquote><p>"Tôi quan tâm đến sức khoẻ gia đình. Tôi muốn bữa ăn đủ dinh dưỡng, xứng với mức sống mình đang có. Nhưng tôi không có thời gian của người nội trợ toàn thời gian. Tôi cần thứ gì đó: nhanh, đủ chất, không rẻ tiền — vì tôi đi làm cả ngày, tôi xứng đáng được ăn tốt và cho gia đình ăn tốt."</p></blockquote>
+      </div>
+      <div class="bi-en">
+        <span class="lang-tag en">EN</span>
+        <h4>THE REAL INSIGHT ISN'T 'WHAT TO EAT TODAY' — IT'S WHAT'S BEHIND THAT</h4>
+        <blockquote><p>"I care about my family's health. I want nutritious meals that match the quality of life I've built. But I don't have the time of a full-time homemaker. I need something: quick, genuinely nutritious, not cheap — because I work hard all day, and I deserve to feed my family well."</p></blockquote>
+      </div>
+    </div>
+    <div class="bi">
+      <div class="bi-vi">
+        <span class="lang-tag vi">VI</span>
+        <h4>MẶC DÙ HIỆN NAY NHIỀU HÀNG QUÁN ĐỒ SỐNG, NHƯNG NGƯỜI VIỆT VẪN THÍCH ĂN ĐỒ CHÍN</h4>
+        <p>Chỉ ~13% người Việt thích ăn cá sống (Q&amp;Me). Văn hoá ẩm thực Việt là <strong>nấu chín</strong> — đặc biệt khi nấu cho trẻ em.</p>
+        <p style="background:var(--cream);padding:10px 14px;border-radius:8px;border-left:3px solid var(--salmon);font-size:13px;"><strong>→ Nguyên tắc hình ảnh Vietnam:</strong> Bên cạnh hình ảnh cá hồi sống, ưu tiên làm nổi bật các món cá hồi nấu chín đặc trưng Việt.</p>
+      </div>
+      <div class="bi-en">
+        <span class="lang-tag en">EN</span>
+        <h4>DESPITE THE RISE OF RAW FOOD TRENDS, VIETNAMESE STILL PREFER COOKED</h4>
+        <p>Only ~13% of Vietnamese enjoy raw fish. Vietnamese food culture is fundamentally <strong>cooked</strong> — especially when cooking for children.</p>
+        <p style="background:var(--cream);padding:10px 14px;border-radius:8px;border-left:3px solid var(--salmon);font-size:13px;"><strong>→ Vietnam visual rule:</strong> Priority visual is cooked salmon in a Vietnamese family meal setting. Not raw fillet. Not restaurant sashimi plating.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ S05 — CONCEPT ══ -->
+<section id="s05" class="slide slide-cream">
+  <div class="slide-header" style="border-bottom-color:rgba(224,112,69,0.2);">
+    <span class="slide-num">05</span>
+    <div>
+      <span class="slide-section-tag">Preamble</span>
+      <div class="slide-title">THE CONCEPT</div>
+    </div>
+  </div>
+  <div class="slide-body">
+    <div class="concept-headline">
+      "Bữa cá vẫn là cách người Việt nói yêu —<br>hôm nay, <em>lời yêu ấy 'nhiều' hơn với cá hồi"</em>
+    </div>
+    <div style="text-align:center;font-size:15px;color:var(--gray-600);font-style:italic;margin-bottom:32px;">"A fish meal has always been Vietnam's way of saying 'I love you' —<br>today, we say it a little better."</div>
+    <div class="bi">
+      <div class="bi-vi">
+        <span class="lang-tag vi">VI</span>
+        <h4>NỀN TẢNG VĂN HOÁ</h4>
+        <p>Người Việt có câu: <strong>"Cơm với cá như mà với con"</strong> — cơm và cá gắn bó như mẹ với con. Từ bao đời, bữa cá trên mâm không chỉ là thực phẩm — đó là cách mẹ nói <em>"tôi lo cho con"</em>, cách vợ nói <em>"tôi chăm anh"</em>, cách gia đình nói <em>"bữa này quan trọng."</em></p>
+        <p>Thế hệ hôm nay không từ bỏ truyền thống đó. Họ <strong>nâng nó lên.</strong></p>
+        <p>Bà kho cá tràu — bằng tình yêu và thời gian.<br>Mẹ kho cá hồi Chile — bằng tình yêu và sự lựa chọn thông minh.</p>
+        <p>Cách nấu vẫn vậy. Gia vị vẫn vậy. Tình yêu vẫn vậy.<br>Chỉ có dinh dưỡng tốt hơn. Nguồn gốc minh bạch hơn. Sức khoẻ được chăm sóc tốt hơn.</p>
+      </div>
+      <div class="bi-en">
+        <span class="lang-tag en">EN</span>
+        <h4>CULTURAL FOUNDATION</h4>
+        <p>Vietnamese have a saying: <strong>"Rice and fish are like mother and child"</strong> — inseparable, essential. For generations, a fish dish wasn't just food — it was how a mother said <em>I care for you</em>, how a wife said <em>I look after you</em>, how a family said <em>this meal matters.</em></p>
+        <p>Today's generation isn't abandoning that tradition. They're <strong>elevating it.</strong></p>
+        <p>Grandma braised snakehead fish — with love and time.<br>Mom braises Chilean salmon — with love and a smarter choice.</p>
+        <p>Same cooking method. Same spices. Same love.<br>Better nutrition. More transparent origin. Better health outcomes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ BRAND STRATEGY DIVIDER ══ -->
+<div id="brand-strategy" class="section-break">
+  <span class="section-break-num">01</span>
+  <span class="section-break-title">Brand Strategy</span>
+  <span class="section-break-sub">About Us · Purpose · Narrative · Personality · Tone · Brand Compass · S06 – S11</span>
+</div>
+
+<!-- ══ S06 — ABOUT US ══ -->
+<section id="s06" class="slide">
+  <div class="slide-header">
+    <span class="slide-num">06</span>
+    <div>
+      <span class="slide-section-tag">Brand Strategy</span>
+      <div class="slide-headline-vi">AquaChile — người bạn đồng hành của bữa cơm Việt.</div>
+      <div class="slide-headline-en">AquaChile — A companion at the Vietnamese family table.</div>
+    </div>
+  </div>
+  <div class="slide-body">
+    <div class="bi">
+      <div class="bi-vi">
+        <span class="lang-tag vi">VI</span>
+        <h4>AQUACHILE — GLOBAL</h4>
+        <p>Thành lập tại Chile, AquaChile là một trong những công ty nuôi cá hồi lớn nhất thế giới — hơn 30 năm kinh nghiệm, nuôi cá hồi Atlantic tại vùng biển Patagonia với ba điều kiện lý tưởng: nhiệt độ thấp, dòng chảy mạnh, hệ sinh thái sạch. Đạt chứng nhận ASC và GlobalGAP — không kháng sinh, không chất cấm, truy xuất nguồn gốc từng lô.</p>
+        <hr>
+        <h4>AQUACHILE — TẠI VIỆT NAM</h4>
+        <p>Chile là nhà cung cấp cá hồi đông lạnh dẫn đầu tại Việt Nam — chiếm ~55% thị phần phân khúc cá hồi Atlantic đông lạnh (ITC Trade Map). Mục tiêu của AquaChile: trở thành thương hiệu cá hồi Chile được gia đình Việt tin chọn nhiều nhất — bắt đầu từ Hà Nội và TP.HCM, nơi nhu cầu thực phẩm chất lượng cao đang tăng nhanh nhất.</p>
+      </div>
+      <div class="bi-en">
+        <span class="lang-tag en">EN</span>
+        <h4>AQUACHILE — GLOBAL</h4>
+        <p>Founded in Chile, AquaChile is one of the world's largest salmon farming companies — 30+ years of experience, farming Atlantic salmon in Patagonian waters with three ideal conditions: low temperature, strong currents, clean ecosystem. Certified ASC and GlobalGAP — no antibiotics, no banned substances, full batch traceability.</p>
+        <hr>
+        <h4>AQUACHILE — IN VIETNAM</h4>
+        <p>Chile is Vietnam's leading supplier of frozen salmon — holding ~55% market share in the frozen Atlantic salmon segment (ITC Trade Map). AquaChile's goal: become the most trusted Chilean salmon brand among Vietnamese families — starting in Hanoi and HCMC, where demand for premium food is growing fastest.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ S07 — PURPOSE · MISSION · VISION ══ -->
+<section id="s07" class="slide">
+  <div class="slide-header">
+    <span class="slide-num">07</span>
+    <div>
+      <span class="slide-section-tag">Brand Strategy</span>
+      <div class="slide-headline-vi">SỨ MỆNH VÀ TẦM NHÌN</div>
+      <div class="slide-headline-en">PURPOSE · MISSION · VISION</div>
+    </div>
+  </div>
+  <div class="slide-body">
+    <div class="card-grid card-grid-3" style="margin-bottom:0;">
+      <div class="card card-primary">
+        <span class="card-tag">PURPOSE — Mục đích / Why we exist</span>
+        <div class="bi" style="border:none;border-radius:0;margin:0;">
+          <div class="bi-vi" style="padding:0;border:none;background:transparent;">
+            <span class="lang-tag vi" style="margin-bottom:8px;">VI</span>
+            <blockquote style="margin:0 0 12px;"><p>Mang đến người Việt bữa ăn dinh dưỡng, đáng tin — để gắn kết, để chăm sóc nhau.</p></blockquote>
+          </div>
+        </div>
+        <div class="bi-en" style="padding:0;background:transparent;">
+          <span class="lang-tag en" style="margin-bottom:8px;">EN</span>
+          <blockquote style="margin:0;"><p>Bring Vietnamese families nutritious, trustworthy food — to connect, to care for one another.</p></blockquote>
+        </div>
+      </div>
+      <div class="card">
+        <span class="card-tag">MISSION — Sứ mệnh / What we do</span>
+        <span class="lang-tag vi" style="margin-bottom:8px;">VI</span>
+        <blockquote style="margin-bottom:12px;"><p>Cung cấp cá hồi Chile chất lượng cao — nuôi trồng có trách nhiệm, minh bạch nguồn gốc — đến tay người tiêu dùng Việt Nam qua các kênh phân phối đáng tin cậy.</p></blockquote>
+        <span class="lang-tag en" style="margin-bottom:8px;">EN</span>
+        <blockquote style="margin:0;"><p>To deliver premium Chilean salmon — responsibly farmed, transparently sourced — into the hands of Vietnamese consumers through trusted distribution channels.</p></blockquote>
+      </div>
+      <div class="card">
+        <span class="card-tag">VISION — Tầm nhìn / Where we're going</span>
+        <span class="lang-tag vi" style="margin-bottom:8px;">VI</span>
+        <blockquote style="margin-bottom:12px;"><p>Trở thành thương hiệu cá hồi Chile được người tiêu dùng Việt Nam tin tưởng và lựa chọn nhiều nhất — không chỉ vì chất lượng, mà vì AquaChile hiểu bữa cơm Việt.</p></blockquote>
+        <span class="lang-tag en" style="margin-bottom:8px;">EN</span>
+        <blockquote style="margin:0;"><p>To become the most trusted and chosen Chilean salmon brand by Vietnamese consumers — not just for quality, but because AquaChile understands the Vietnamese family table.</p></blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ S08 — NARRATIVE ══ -->
+<section id="s08" class="slide">
+  <div class="slide-header">
+    <span class="slide-num">08</span>
+    <div>
+      <span class="slide-section-tag">Brand Strategy</span>
+      <div class="slide-headline-vi">Cảm hứng thương hiệu với bữa cơm người Việt.</div>
+      <div class="slide-headline-en">Brand inspiration and the Vietnamese family table.</div>
+    </div>
+  </div>
+  <div class="slide-body">
+    <div class="bi" style="margin-bottom:24px;">
+      <div class="bi-vi">
+        <span class="lang-tag vi">VI</span>
+        <h4>BRAND NARRATIVE</h4>
+        <p><em>(Giữ nguyên tinh thần global — nguồn gốc Chile, vùng biển Patagonia, tiêu chuẩn nuôi trồng)</em></p>
+        <p>Ở tận cùng phía Nam bán cầu, nơi Thái Bình Dương gặp gió Patagonia — cá hồi AquaChile lớn lên trong dòng nước lạnh thuần khiết, đạt tiêu chuẩn nuôi trồng khắt khe nhất thế giới.</p>
+        <p>Hành trình từ Chile đến Việt Nam không chỉ là vận chuyển. Đó là cam kết: <strong>thực phẩm tốt nhất từ đại dương — đến tay người mẹ đang nấu bữa tối cho gia đình.</strong></p>
+        <p>Khi cá hồi Chile vào bếp Việt — nó không mang theo phong cách nhà hàng hay hương vị xa lạ. Nó thích nghi: vào nồi kho gừng, vào tô canh chua, vào bát cháo ăn dặm của con.</p>
+        <p>AquaChile không chỉ là nhà cung cấp — mà là <strong>người bạn đồng hành của bữa cơm Việt.</strong></p>
+      </div>
+      <div class="bi-en">
+        <span class="lang-tag en">EN</span>
+        <h4>BRAND NARRATIVE</h4>
+        <p><em>(Global brand spirit preserved — Chilean origin, Patagonian waters, farming standards)</em></p>
+        <p>At the southern tip of the hemisphere, where the Pacific meets Patagonian winds — AquaChile salmon grow in cold, pristine waters under the world's strictest standards.</p>
+        <p>The journey from Chile to Vietnam isn't just logistics. It's a commitment: <strong>the finest food from the ocean — into the hands of a mother cooking dinner for her family.</strong></p>
+        <p>When Chilean salmon enters the Vietnamese kitchen — it doesn't bring restaurant styling or foreign flavors. It adapts: into a braised ginger pot, a sour soup, a baby's congee bowl.</p>
+        <p>AquaChile isn't just a supplier — it's <strong>a companion at the Vietnamese family table.</strong></p>
+      </div>
+    </div>
+    <div class="bi">
+      <div class="bi-vi">
+        <span class="lang-tag vi">VI</span>
+        <h4>CONCEPT LINE (VIETNAM)</h4>
+        <blockquote><p>"Bữa cá vẫn là cách người Việt nói yêu — hôm nay, nói 'nhiều' hơn một chút."</p></blockquote>
+      </div>
+      <div class="bi-en">
+        <span class="lang-tag en">EN</span>
+        <h4>CONCEPT LINE (VIETNAM)</h4>
+        <blockquote><p>"A fish meal has always been Vietnam's way of saying 'I love you' — today, we say it a little better."</p></blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ S09 — PERSONALITY ══ -->
+<section id="s09" class="slide">
+  <div class="slide-header">
+    <span class="slide-num">09</span>
+    <div>
+      <span class="slide-section-tag">Brand Strategy</span>
+      <div class="slide-headline-vi">Tính cách thương hiệu — nhất quán dù nói với ai, ở đâu.</div>
+      <div class="slide-headline-en">Brand personality — consistent no matter who we speak to, or where.</div>
+    </div>
+  </div>
+  <div class="slide-body">
+    <p style="font-size:12px;color:var(--gray-600);margin-bottom:20px;text-transform:uppercase;letter-spacing:0.08em;font-weight:600;">Tính cách thương hiệu — giữ nguyên 100% từ Global · Brand Personality — 100% unchanged from Global</p>
+    <div class="personality-cards">
+      <div class="p-card">
+        <div class="p-card-header">
+          <h3>TRANSPARENT</h3>
+          <div class="p-sub">Minh bạch</div>
+        </div>
+        <div class="p-card-body">
+          <p><strong>VI:</strong> Nguồn gốc, quy trình nuôi, chứng nhận — nói thẳng, không hoa mỹ. Người mua muốn kiểm tra? Tốt — hãy kiểm tra.</p>
+          <p><strong>EN:</strong> Origin, farming process, certifications — stated clearly, no embellishment. Buyers want to verify? Good — let them.</p>
+        </div>
+        <div class="p-card-vn">
+          <strong>Tại Việt Nam</strong>
+          84,6% người tiêu dùng coi trọng truy xuất nguồn gốc. Minh bạch không phải điểm cộng — đó là điều kiện tối thiểu để được tin.
+          <br><br>
+          <em>84.6% value traceability. Transparency isn't a bonus — it's the minimum condition for trust.</em>
+        </div>
+      </div>
+      <div class="p-card">
+        <div class="p-card-header">
+          <h3>RELIABLE</h3>
+          <div class="p-sub">Đáng tin</div>
+        </div>
+        <div class="p-card-body">
+          <p><strong>VI:</strong> Nhất quán về chất lượng. Mỗi lô hàng đúng cam kết. Mỗi claim có bằng chứng — không chỉ slogan.</p>
+          <p><strong>EN:</strong> Consistent quality. Every batch keeps its promise. Every claim has proof — not just slogans.</p>
+        </div>
+        <div class="p-card-vn">
+          <strong>Tại Việt Nam</strong>
+          Niềm tin vào thực phẩm nhập khẩu được xây bằng sự nhất quán theo thời gian — không phải một lần quảng cáo tốt.
+          <br><br>
+          <em>Trust in imported food is built through consistent performance over time — not one good advertisement.</em>
+        </div>
+      </div>
+      <div class="p-card">
+        <div class="p-card-header">
+          <h3>EXPERT</h3>
+          <div class="p-sub">Chuyên gia</div>
+        </div>
+        <div class="p-card-body">
+          <p><strong>VI:</strong> Hiểu cá hồi từ trang trại đến bàn ăn. Tư vấn được: chọn phần cắt nào, bảo quản thế nào, nấu món gì.</p>
+          <p><strong>EN:</strong> Know salmon from farm to table — advise: which cut, how to store, what to cook. Not to show off — so buyers genuinely benefit.</p>
+        </div>
+        <div class="p-card-vn">
+          <strong>Tại Việt Nam</strong>
+          Expert = giải được bài toán "hôm nay nấu gì" với công thức Việt cụ thể.
+          <br><br>
+          <em>Expert = solving the "what to cook today" problem with specific Vietnamese recipes.</em>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ S10 — TONE & STYLE ══ -->
+<section id="s10" class="slide">
+  <div class="slide-header">
+    <span class="slide-num">10</span>
+    <div>
+      <span class="slide-section-tag">Brand Strategy</span>
+      <div class="slide-headline-vi">Tính cách thương hiệu không đổi — cách nói chuyện thích nghi cho người Việt.</div>
+      <div class="slide-headline-en">Brand personality stays the same — the way we speak adapts for Vietnam.</div>
+    </div>
+  </div>
+  <div class="slide-body">
+    <h4 style="margin-bottom:12px;">TONE SPECTRUM — Vietnam vs Global</h4>
+    <div style="overflow-x:auto;margin-bottom:28px;">
+      <table>
+        <thead><tr><th>Chiều / Dimension</th><th>Global Default</th><th>Vietnam Adaptation</th></tr></thead>
+        <tbody>
+          <tr><td>Cảm xúc / Emotion</td><td>Refined, tinh tế</td><td><strong>Gần gũi, ấm áp, đời thường · Warm, familiar, everyday</strong></td></tr>
+          <tr><td>Ngôn ngữ / Language</td><td>Formal, premium</td><td><strong>Thân mật, rõ lợi ích, dễ hiểu · Friendly, benefit-clear, accessible</strong></td></tr>
+          <tr><td>Storytelling</td><td>Hành trình từ biển Chile</td><td><strong>Bữa cơm gia đình Việt hàng ngày · Vietnamese family table every day</strong></td></tr>
+          <tr><td>Poetic</td><td>Ẩn dụ, hoa mỹ</td><td><strong>Ít poetic — nói thẳng nhưng có chiều sâu cảm xúc · Direct but emotionally layered</strong></td></tr>
+          <tr><td>Sức khoẻ / Health</td><td>Sustainability, bền vững</td><td><strong>Dinh dưỡng cho trẻ em &amp; gia đình · Nutrition for children &amp; family</strong></td></tr>
+          <tr><td>Tốc độ / Pace</td><td>Chậm rãi, premium</td><td><strong>Nhanh gọn — respect thời gian người bận rộn · Quick and concise</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4 style="margin-bottom:16px;">VÍ DỤ THỰC TẾ — ĐÚNG vs SAI · REAL EXAMPLES — RIGHT vs WRONG</h4>
+    <div class="wr-pair">
+      <h4>Về nguồn gốc / On origin</h4>
+      <div class="wr-item wr-wrong"><span class="wr-icon">✕</span><span><em>"Từ vùng đại dương Patagonia huyền bí, nơi thiên nhiên ngàn đời thuần khiết..." / "From the mystical Patagonian ocean, where nature has been pure for millennia..."</em></span></div>
+      <div class="wr-item wr-right"><span class="wr-icon">✓</span><span><em>"Cá hồi nuôi tại vùng biển lạnh Patagonia, Chile. Scan QR để xem nguồn gốc từng lô." / "Raised in cold Patagonian waters, Chile. Scan QR to trace each batch's origin."</em></span></div>
+    </div>
+    <div class="wr-pair">
+      <h4>Về dinh dưỡng / On nutrition</h4>
+      <div class="wr-item wr-wrong"><span class="wr-icon">✕</span><span><em>"AquaChile — người bạn đồng hành trên hành trình sức khoẻ toàn diện..." / "AquaChile — your companion on a holistic health journey."</em></span></div>
+      <div class="wr-item wr-right"><span class="wr-icon">✓</span><span><em>"100g cá hồi Chile có gần 2g Omega-3 — đủ liều khuyến nghị mỗi ngày cho cả nhà." / "100g of Chilean salmon has nearly 2g of Omega-3 — the recommended daily amount for the whole family."</em></span></div>
+    </div>
+    <div class="wr-pair">
+      <h4>Về nấu ăn / On cooking</h4>
+      <div class="wr-item wr-wrong"><span class="wr-icon">✕</span><span><em>"Khám phá hương vị tinh tế của cá hồi trong từng công thức độc đáo." / "Discover the delicate flavors of salmon in each unique recipe."</em></span></div>
+      <div class="wr-item wr-right"><span class="wr-icon">✓</span><span><em>"Kho với gừng và nước mắm — 15 phút, cơm trắng ăn hết sạch." / "Braise with ginger and fish sauce — 15 minutes, white rice, the whole family finishes every bite."</em></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ S11 — BRAND COMPASS ══ -->
+<section id="s11" class="slide slide-cream">
+  <div class="slide-header" style="border-bottom-color:rgba(224,112,69,0.2);">
+    <span class="slide-num">11</span>
+    <div>
+      <span class="slide-section-tag">Brand Strategy</span>
+      <div class="slide-headline-vi">La bàn thương hiệu — định hướng mọi quyết định truyền thông.</div>
+      <div class="slide-headline-en">Brand compass — guiding every communication decision.</div>
+    </div>
+  </div>
+  <div class="slide-body">
+    <div class="compass-wrap">
+      <div class="compass">
+        <div class="compass-axis-h"></div>
+        <div class="compass-axis-v"></div>
+        <div class="compass-center">AQUA<br>CHILE<br>VN</div>
+        <div class="compass-point top">DINH DƯỠNG THẬT<span class="compass-label-sub">Real Nutrition</span></div>
+        <div class="compass-point bottom">DỄ NẤU KIỂU VIỆT<span class="compass-label-sub">Easy Vietnamese Cooking</span></div>
+        <div class="compass-point left">GIA ĐÌNH<span class="compass-label-sub">Family</span></div>
+        <div class="compass-point right">ĐÁNG TIN<span class="compass-label-sub">Trustworthy</span></div>
+      </div>
+    </div>
+    <div class="card-grid card-grid-2">
+      <div class="card">
+        <h4>↑ DINH DƯỠNG THẬT — Real Nutrition</h4>
+        <p>Omega-3, DHA, protein chất lượng cao. Không phải claim marketing — là sự thật có số liệu. Mọi communication đều có thể neo vào đây.</p>
+        <p style="font-size:12px;color:var(--gray-600);font-style:italic;">Omega-3, DHA, high-quality protein. Not a marketing claim — a verifiable fact. Every communication can anchor here.</p>
+      </div>
+      <div class="card">
+        <h4>← GIA ĐÌNH — Family</h4>
+        <p>Cá hồi Chile không phải thực phẩm đặc biệt dịp đặc biệt. Đây là nguyên liệu cho bữa cơm gia đình hàng ngày — mang tình yêu và sự chăm sóc.</p>
+        <p style="font-size:12px;color:var(--gray-600);font-style:italic;">Chilean salmon isn't just for special occasions. It's an ingredient for the everyday family meal — carrying love and care.</p>
+      </div>
+      <div class="card">
+        <h4>→ ĐÁNG TIN — Trustworthy</h4>
+        <p>Nguồn gốc Chile rõ ràng. Chứng nhận quốc tế. QR truy xuất. Không kháng sinh. Mỗi điểm tiếp xúc đều phải củng cố niềm tin đó.</p>
+        <p style="font-size:12px;color:var(--gray-600);font-style:italic;">Clear Chilean origin. International certifications. QR traceability. No antibiotics. Every touchpoint must reinforce this trust.</p>
+      </div>
+      <div class="card">
+        <h4>↓ DỄ NẤU KIỂU VIỆT — Easy Vietnamese Cooking</h4>
+        <p>Kho, áp chảo, cháo, canh chua — không cần kỹ năng đặc biệt. 15–20 phút. Gia vị quen. Đây là cách cá hồi Chile trở thành bữa cơm hàng ngày chứ không chỉ là dịp đặc biệt.</p>
+        <p style="font-size:12px;color:var(--gray-600);font-style:italic;">Braised, pan-seared, congee, sour soup — no special skills. 15–20 minutes. Familiar spices. This is how salmon becomes an everyday meal.</p>
+      </div>
+    </div>
+    <div style="background:var(--white);border:1px solid rgba(224,112,69,0.3);border-radius:10px;padding:16px 20px;margin-top:16px;">
+      <p style="margin:0;font-size:13px;"><strong>VI:</strong> Trước khi publish bất kỳ content, design, hay campaign nào — hỏi: <em>"Piece này có neo vào ít nhất 1 trong 4 trục không?"</em> Nếu không → cần xem lại.</p>
+      <p style="margin:8px 0 0;font-size:13px;color:var(--gray-600);"><strong>EN:</strong> Before publishing any content, design, or campaign — ask: <em>"Does this piece anchor to at least 1 of the 4 compass directions?"</em> If not → reconsider.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ VISUAL SYSTEM DIVIDER ══ -->
+<div id="visual" class="section-break">
+  <span class="section-break-num">02</span>
+  <span class="section-break-title">Visual System</span>
+  <span class="section-break-sub">Logo · Color · Typography · Photography · S12 – S14</span>
+</div>
+
+<!-- ══ S12 — LOGO ══ -->
+<section id="s12" class="slide">
+  <div class="slide-header">
+    <span class="slide-num">12</span>
+    <div>
+      <span class="slide-section-tag">Visual System</span>
+      <div class="slide-title">LOGO: ISOLOGOTYPE · SECURITY AREA · MINIMUM SIZE · INCORRECT USES</div>
+      <div class="slide-headline-en" style="margin-top:6px;font-style:normal;color:var(--gray-600);font-size:13px;">The logo is our most important asset — protect it in every application.</div>
+    </div>
+  </div>
+  <div class="slide-body">
+    <div class="bi">
+      <div class="bi-vi">
+        <span class="lang-tag vi">VI</span>
+        <h4>ISOLOGOTYPE — Cấu trúc logo</h4>
+        <p><em>(Tham chiếu Global Brandbook — không thay đổi)</em></p>
+        <ul>
+          <li>Logo bao gồm: symbol + wordmark (theo Global)</li>
+          <li>Tỷ lệ giữa symbol và wordmark: giữ nguyên theo Global</li>
+          <li>Không được tách symbol khỏi wordmark trừ khi được Global approve</li>
+        </ul>
+        <hr>
+        <h4>SECURITY AREA — Vùng bảo vệ</h4>
+        <ul>
+          <li>Vùng clear space tối thiểu xung quanh logo: theo quy định Global</li>
+          <li>Không được đặt bất kỳ element nào vào vùng bảo vệ</li>
+          <li>Áp dụng cho mọi ứng dụng: digital, print, packaging, POS</li>
+        </ul>
+        <hr>
+        <h4>MINIMUM SIZE — Kích thước tối thiểu</h4>
+        <ul>
+          <li>Kích thước tối thiểu cho print: theo Global</li>
+          <li>Kích thước tối thiểu cho digital: theo Global</li>
+          <li>Dưới kích thước tối thiểu: logo mất legibility → không sử dụng</li>
+        </ul>
+        <hr>
+        <h4>INCORRECT USES — Các cách dùng sai</h4>
+        <p><em>(Những lỗi hay gặp tại VN)</em></p>
+        <ul class="arrow-list">
+          <li style="color:#C0392B;">Không kéo dãn / nén logo theo bất kỳ hướng nào</li>
+          <li style="color:#C0392B;">Không thay đổi màu logo ngoài các phiên bản được approved</li>
+          <li style="color:#C0392B;">Không đặt logo trên nền có độ tương phản thấp</li>
+          <li style="color:#C0392B;">Không thêm drop shadow, outline hay effect vào logo</li>
+          <li style="color:#C0392B;">Không đặt logo đè lên hình ảnh phức tạp mà không có vùng nền rõ</li>
+          <li style="color:#C0392B;">Không dùng logo cũ / phiên bản chưa được update</li>
+        </ul>
+      </div>
+      <div class="bi-en">
+        <span class="lang-tag en">EN</span>
+        <h4>ISOLOGOTYPE</h4>
+        <p>Symbol + wordmark structure per Global Brandbook. Do not separate without Global approval.</p>
+        <hr>
+        <h4>SECURITY AREA</h4>
+        <p>Minimum clear space per Global spec. No elements within protected zone. Applies to digital, print, packaging, POS.</p>
+        <hr>
+        <h4>MINIMUM SIZE</h4>
+        <p>Per Global Brandbook for print and digital. Below minimum: logo loses legibility → do not use.</p>
+        <hr>
+        <h4>INCORRECT USES (common Vietnam issues)</h4>
+        <ul class="arrow-list">
+          <li style="color:#C0392B;">No stretching or distorting in any direction</li>
+          <li style="color:#C0392B;">No unapproved color changes</li>
+          <li style="color:#C0392B;">No low-contrast backgrounds</li>
+          <li style="color:#C0392B;">No drop shadows, outlines, or effects</li>
+          <li style="color:#C0392B;">No placement over complex imagery without clear background area</li>
+          <li style="color:#C0392B;">No outdated logo versions</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ S13 — COLOR ══ -->
+<section id="s13" class="slide">
+  <div class="slide-header">
+    <span class="slide-num">13</span>
+    <div>
+      <span class="slide-section-tag">Visual System</span>
+      <div class="slide-headline-vi">Màu sắc không chỉ là aesthetic — mỗi màu mang thông điệp riêng với người Việt.</div>
+      <div class="slide-headline-en">Color is not just aesthetic — each color carries its own message for Vietnamese consumers.</div>
+    </div>
+  </div>
+  <div class="slide-body">
+    <div class="color-grid">
+      <div class="swatch">
+        <div class="swatch-color" style="background:#E07045;"></div>
+        <div class="swatch-info"><span class="swatch-name">Salmon Orange</span><span class="swatch-hex">#E07045</span></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#FFFFFF;border-bottom:1px solid #E8E8E8;"></div>
+        <div class="swatch-info"><span class="swatch-name">Clean White</span><span class="swatch-hex">#FFFFFF</span></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#1A1A1A;"></div>
+        <div class="swatch-info"><span class="swatch-name">Deep Black</span><span class="swatch-hex">#1A1A1A</span></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#2B5F8F;"></div>
+        <div class="swatch-info"><span class="swatch-name">Ocean Blue</span><span class="swatch-hex">#2B5F8F</span></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-color" style="background:#FFF8F0;border-bottom:1px solid #E8E8E8;"></div>
+        <div class="swatch-info"><span class="swatch-name">Warm Cream</span><span class="swatch-hex">#FFF8F0</span><span class="swatch-badge">Vietnam Addition</span></div>
+      </div>
+    </div>
+
+    <div class="bi" style="margin-bottom:24px;">
+      <div class="bi-vi">
+        <span class="lang-tag vi">VI</span>
+        <h4>PRIMARY COLORS — Corporate Color (Giữ nguyên Global)</h4>
+        <p><strong>SALMON ORANGE:</strong> Gợi màu bếp lửa ấm — bữa cơm gia đình. Khác hoàn toàn với màu xanh lạnh của hải sản thông thường → tạo cảm giác ấm, gần gũi. Đây là màu quan trọng nhất để khác biệt hoá với cá hồi Na Uy (blue-dominant).</p>
+        <p><strong>CLEAN WHITE:</strong> Gắn với vệ sinh, sạch sẽ — cực quan trọng với người lo về an toàn thực phẩm. Nền trắng + thông tin rõ = <em>"tôi không có gì cần giấu"</em> → tăng niềm tin.</p>
+        <p><strong>DEEP BLACK:</strong> Sự chắc chắn, đáng tin. Dùng cho typography và outline illustration (Vietnam Illustration System). Không dùng làm background lớn.</p>
+        <p><strong>OCEAN BLUE:</strong> Hình ảnh Chile — vùng biển xa, lạnh, sạch. Dùng có chọn lọc cho content về xuất xứ và truy xuất. Tránh dùng nhiều → nhầm với cá hồi Na Uy.</p>
+        <hr>
+        <h4>COMPLEMENTARY — Vietnam Addition</h4>
+        <p><strong>WARM CREAM #FFF8F0:</strong> Tạo nền ấm áp cho bối cảnh bữa cơm Việt. Gợi màu gạo, cơm trắng, mâm cơm. Dùng cho: recipe cards, social lifestyle, packaging illustration area, POS family/everyday tone. Không dùng cho: packaging mặt trước, content premium/formal.</p>
+      </div>
+      <div class="bi-en">
+        <span class="lang-tag en">EN</span>
+        <h4>PRIMARY COLORS (Global — unchanged)</h4>
+        <p><strong>SALMON ORANGE:</strong> Warm kitchen fire, fresh fish tone. Completely different from the cold blue of typical seafood → warm, familiar feel. Most important differentiator from Norwegian salmon (blue-dominant positioning).</p>
+        <p><strong>CLEAN WHITE:</strong> Cleanliness, food safety trust signal. White background + clear information = <em>"nothing to hide"</em> → directly builds trust.</p>
+        <p><strong>DEEP BLACK:</strong> Certainty, trust, typography clarity, illustration outline. Do not use as large backgrounds.</p>
+        <p><strong>OCEAN BLUE:</strong> Chile/origin reference — far, cold, clean sea. Use selectively for traceability content. Avoid overuse → confusion with Norwegian salmon positioning.</p>
+        <hr>
+        <h4>COMPLEMENTARY — Vietnam Addition</h4>
+        <p><strong>WARM CREAM #FFF8F0:</strong> Evokes rice and the Vietnamese family table. Use for: lifestyle/recipe/family content, social media backgrounds, packaging side panels, everyday POS. Never for: product front-facing packaging, premium/formal content.</p>
+      </div>
+    </div>
+
+    <h4 style="margin-bottom:12px;">COLOR APPLICATION SUMMARY</h4>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead><tr><th>Màu / Color</th><th>Dùng khi / Use when</th><th>Không dùng khi / Avoid when</th></tr></thead>
+        <tbody>
+          <tr><td><strong style="color:var(--salmon);">Salmon Orange</strong></td><td>Brand color chính, CTA, highlight</td><td class="no-td">Background lớn — dùng tiết kiệm</td></tr>
+          <tr><td><strong>Clean White</strong></td><td>Background premium, product shots</td><td class="no-td">Lifestyle/family content (dùng Warm Cream)</td></tr>
+          <tr><td><strong>Deep Black</strong></td><td>Typography, illustration outline</td><td class="no-td">Background lớn</td></tr>
+          <tr><td><strong style="color:var(--blue);">Ocean Blue</strong></td><td>Origin/traceability content</td><td class="no-td">Main brand color (secondary only)</td></tr>
+          <tr><td><strong style="color:#C07840;">Warm Cream</strong></td><td>Lifestyle, recipe, family content</td><td class="no-td">Formal/premium product content</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ══ S14 — APPLICATION / TYPOGRAPHY / PHOTOGRAPHY ══ -->
+<section id="s14" class="slide">
+  <div class="slide-header">
+    <span class="slide-num">14</span>
+    <div>
+      <span class="slide-section-tag">Visual System</span>
+      <div class="slide-headline-vi">Hệ thống ứng dụng — nhất quán trên mọi nền, mọi font, mọi hình ảnh.</div>
+      <div class="slide-headline-en">Application system — consistent across all backgrounds, fonts, and imagery.</div>
+    </div>
+  </div>
+  <div class="slide-body">
+    <div class="bi" style="margin-bottom:24px;">
+      <div class="bi-vi">
+        <span class="lang-tag vi">VI</span>
+        <h4>APPLICATION ON BACKGROUNDS</h4>
+        <p><em>(Giữ nguyên theo Global Brandbook — tóm tắt cho đội ngũ VN)</em></p>
+        <ul>
+          <li><strong>Nền trắng (White):</strong> Phiên bản chuẩn — luôn đúng</li>
+          <li><strong>Nền Salmon Orange:</strong> Dùng logo phiên bản reversed/white</li>
+          <li><strong>Nền Warm Cream (Vietnam):</strong> Dùng logo full color — kiểm tra độ tương phản</li>
+          <li><strong>Nền hình ảnh:</strong> Cần overlay hoặc vùng nền rõ cho logo</li>
+          <li><strong>Nền đen:</strong> Dùng logo reversed — theo Global spec</li>
+        </ul>
+      </div>
+      <div class="bi-en">
+        <span class="lang-tag en">EN</span>
+        <h4>APPLICATION ON BACKGROUNDS</h4>
+        <p>Logo and typography work on:</p>
+        <ul>
+          <li>White (standard — always correct)</li>
+          <li>Salmon Orange (reversed/white version)</li>
+          <li>Warm Cream (full color — check contrast)</li>
+          <li>Photo backgrounds (with overlay or clear area)</li>
+          <li>Black (reversed — per Global spec)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="bi" style="margin-bottom:24px;">
+      <div class="bi-vi">
+        <span class="lang-tag vi">VI</span>
+        <h4>TYPOGRAPHY — Bổ sung cho tiếng Việt</h4>
+        <p>Tiếng Việt có hệ thống dấu phức tạp — 6 thanh × nhiều nguyên âm. Font không hỗ trợ đầy đủ sẽ bị lỗi dấu → trông không chuyên nghiệp và mất uy tín thương hiệu.</p>
+        <p><strong>Nguyên tắc chọn font tiếng Việt:</strong></p>
+        <ul>
+          <li>Phải có đầy đủ Unicode Vietnamese glyphs</li>
+          <li>Cảm giác tương đồng với font global (weight, width, personality)</li>
+          <li>Test bắt buộc: <em>"Bữa cơm đủ đầy với cá hồi Chile"</em> — xem dấu có đúng không</li>
+          <li>Gợi ý: SVN- variants của font global nếu có</li>
+        </ul>
+        <p style="color:#C0392B;font-weight:600;">Tuyệt đối không dùng: Font encoding cũ (VNI, VIQR, TCVN3) cho bất kỳ tài liệu thương hiệu nào.</p>
+      </div>
+      <div class="bi-en">
+        <span class="lang-tag en">EN</span>
+        <h4>TYPOGRAPHY — Vietnam additions</h4>
+        <p>Global font system unchanged. For Vietnamese: must use Unicode-compatible font with full Vietnamese glyph support. Same visual weight and personality as global font.</p>
+        <p><strong>Required test:</strong> Render full Vietnamese sentence and verify all accent marks are correctly placed.</p>
+        <p style="color:#C0392B;font-weight:600;">Never use legacy Vietnamese encoding (VNI, VIQR, TCVN3) in any brand material.</p>
+      </div>
+    </div>
+    <div class="bi">
+      <div class="bi-vi">
+        <span class="lang-tag vi">VI</span>
+        <h4>PHOTOGRAPHY — Vietnam Direction</h4>
+        <p><strong>Phong cách ưu tiên:</strong></p>
+        <ul>
+          <li>Ánh sáng: <strong>tự nhiên, ấm</strong> — không studio lạnh lẽo</li>
+          <li>Góc chụp: overhead hoặc 45° — thấy rõ màu thịt và texture</li>
+          <li>Nền: gỗ ấm, đá trắng, khăn trải bàn Việt</li>
+          <li>Bối cảnh: <strong>bếp Việt thực tế, bàn ăn gia đình Việt</strong></li>
+          <li>Nhân vật: <strong>người Việt thật</strong> — không model Nhật/Hàn/Tây</li>
+          <li>Món ăn: <strong>ưu tiên cá hồi đã nấu chín</strong> — kho, áp chảo, cháo, canh chua</li>
+        </ul>
+        <p style="color:#C0392B;font-weight:600;">Không dùng: ảnh sashimi/fillet thô là main visual · plating fine-dining · filter oversaturated · model không phải người Việt · bếp quá Tây hoá</p>
+      </div>
+      <div class="bi-en">
+        <span class="lang-tag en">EN</span>
+        <h4>PHOTOGRAPHY — Vietnam Direction</h4>
+        <p><strong>Use:</strong></p>
+        <ul>
+          <li>Natural warm lighting</li>
+          <li>Overhead or 45° food shots showing real flesh color</li>
+          <li>Vietnamese kitchen / table settings</li>
+          <li>Real Vietnamese people only</li>
+          <li>Cooked salmon as primary subject (braised, pan-seared, congee, sour soup)</li>
+        </ul>
+        <p style="color:#C0392B;font-weight:600;">Avoid: raw fillet as hero · fine-dining plating · oversaturated filters · non-Vietnamese models · overly Westernized kitchen settings</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PACKAGING DIVIDER ══ -->
+<div id="packaging" class="section-break">
+  <span class="section-break-num">03</span>
+  <span class="section-break-title">Packaging</span>
+  <span class="section-break-sub">3 Product Lines · S15</span>
+</div>
+
+<!-- ══ S15 — PACKAGING ══ -->
+<section id="s15" class="slide">
+  <div class="slide-header">
+    <span class="slide-num">15</span>
+    <div>
+      <span class="slide-section-tag">Packaging</span>
+      <div class="slide-headline-vi">Bao bì là nơi người mẹ dừng lại 3 giây và quyết định có tin không.</div>
+      <div class="slide-headline-en">Packaging is where a mother pauses for 3 seconds and decides whether to trust.</div>
+    </div>
+  </div>
+  <div class="slide-body">
+    <div class="bi" style="margin-bottom:24px;">
+      <div class="bi-vi">
+        <span class="lang-tag vi">VI</span>
+        <h4>PACKAGING PRINCIPLE — Vietnam</h4>
+        <p>Người mua đứng trước quầy lạnh siêu thị. Có nhiều lựa chọn. Họ nhìn vào bao bì và trong 3 giây phải cảm nhận: <em>"Cái này trông tin, trông tươi, trông đáng tiền."</em> Packaging phải làm được điều đó — không cần đọc hết, chỉ cần <strong>nhìn là cảm được.</strong></p>
+      </div>
+      <div class="bi-en">
+        <span class="lang-tag en">EN</span>
+        <h4>PACKAGING PRINCIPLE — Vietnam</h4>
+        <p>A shopper stands in front of the cold aisle with multiple choices. In 3 seconds they must feel: <em>"This looks trustworthy, fresh, worth the money."</em> Packaging must achieve this without being fully read — just <strong>seen and felt.</strong></p>
+      </div>
+    </div>
+
+    <h4 style="margin-bottom:12px;">INFORMATION HIERARCHY — THỨ TỰ ƯU TIÊN</h4>
+    <div class="card-grid card-grid-3" style="margin-bottom:24px;">
+      <div class="card" style="border-top:3px solid var(--salmon);">
+        <span class="card-tag">TIER 1 — Nhìn thấy từ 1 mét</span>
+        <ul style="font-size:13px;">
+          <li>Logo AquaChile</li>
+          <li>Tên phần cắt rõ bằng tiếng Việt: <em>"Phi lê cá hồi Chile"</em></li>
+          <li>Ảnh thịt cá thật — màu cam tự nhiên</li>
+        </ul>
+      </div>
+      <div class="card" style="border-top:3px solid var(--black);">
+        <span class="card-tag">TIER 2 — Đọc khi cầm lên</span>
+        <ul style="font-size:13px;">
+          <li>Khối lượng + số khẩu phần: <em>"300g · 2 khẩu phần"</em></li>
+          <li>Ngày đóng gói + hạn dùng</li>
+          <li>Xuất xứ: <em>"Nuôi tại Patagonia, Chile"</em></li>
+          <li>1 claim dinh dưỡng: <em>"Giàu Omega-3"</em></li>
+        </ul>
+      </div>
+      <div class="card" style="border-top:3px solid var(--gray-400);">
+        <span class="card-tag">TIER 3 — Tìm hiểu thêm</span>
+        <ul style="font-size:13px;">
+          <li>QR code + <em>"Scan để xem nguồn gốc"</em></li>
+          <li>Thông tin dinh dưỡng đầy đủ</li>
+          <li>Logo chứng nhận (ASC / GlobalGAP)</li>
+          <li>Gợi ý nấu: <em>"Kho gừng · Áp chảo · Cháo"</em></li>
+        </ul>
+      </div>
+    </div>
+
+    <h4 style="margin-bottom:12px;">3 DÒNG SẢN PHẨM · 3 PRODUCT LINES</h4>
+    <div class="tier-grid">
+      <div class="tier tier-premium">
+        <div class="tier-header">① PREMIUM FILLET</div>
+        <div class="tier-body">
+          <p style="font-size:11px;color:var(--gray-600);font-weight:600;text-transform:uppercase;letter-spacing:0.06em;">Nhóm A — Gia đình cao cấp</p>
+          <p>Background trắng · Ảnh fillet đẹp · Claim: <em>"Chuẩn Chile · Sashimi-grade"</em> · QR nổi bật mặt trước · Illustration nhỏ icon áp chảo ở góc</p>
+          <p style="font-size:12px;color:var(--gray-600);font-style:italic;">White background · Premium fillet photo · "Chilean Standard · Sashimi-grade" claim · QR front-facing · Pan-sear illustration accent</p>
+        </div>
+      </div>
+      <div class="tier tier-family">
+        <div class="tier-header">② EVERYDAY FAMILY</div>
+        <div class="tier-body">
+          <p style="font-size:11px;color:var(--gray-600);font-weight:600;text-transform:uppercase;letter-spacing:0.06em;">Nhóm A + C — Bữa cơm hàng ngày</p>
+          <p>Background Warm Cream · Ảnh miếng cá sẵn nấu · Claim: <em>"Cho bữa cơm mỗi ngày · Dễ nấu"</em> · Gợi ý: <em>"Kho · Áp chảo · Canh chua"</em> · Illustration mâm cơm + đũa nhỏ</p>
+          <p style="font-size:12px;color:var(--gray-600);font-style:italic;">Warm Cream · Meal-context imagery · "For everyday meals · Easy to cook" · Cooking suggestions · Family table illustration</p>
+        </div>
+      </div>
+      <div class="tier tier-kids">
+        <div class="tier-header">③ KIDS &amp; HEALTH</div>
+        <div class="tier-body">
+          <p style="font-size:11px;color:var(--gray-600);font-weight:600;text-transform:uppercase;letter-spacing:0.06em;">Nhóm C — Mẹ có con nhỏ</p>
+          <p>Background Warm Cream nhạt · Ảnh miếng cá nhỏ sạch · Claim: <em>"Giàu DHA · Cho bé từ 6 tháng"</em> · Illustration tô cháo + muỗng · Nutrition highlight: DHA/Omega-3 cho trẻ</p>
+          <p style="font-size:12px;color:var(--gray-600);font-style:italic;">Soft Warm Cream · Small clean portions · "Rich in DHA · For babies from 6 months" · Congee bowl illustration · DHA/Omega-3 highlight</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ APPLICATIONS DIVIDER ══ -->
+<div id="applications" class="section-break">
+  <span class="section-break-num">04</span>
+  <span class="section-break-title">Applications</span>
+  <span class="section-break-sub">Illustration System · Social Media · In-Store POS · S16 – S18</span>
+</div>
+
+<!-- ══ S16 — ILLUSTRATION SYSTEM ══ -->
+<section id="s16" class="slide">
+  <div class="slide-header">
+    <span class="slide-num">16</span>
+    <div>
+      <span class="slide-section-tag">Applications</span>
+      <div class="slide-headline-vi">Hệ thống illustration — ngôn ngữ hình ảnh riêng của AquaChile tại Việt Nam.</div>
+      <div class="slide-headline-en">The Vietnam Illustration System — AquaChile's own visual language for Vietnam.</div>
+    </div>
+  </div>
+  <div class="slide-body">
+    <div class="bi" style="margin-bottom:24px;">
+      <div class="bi-vi">
+        <span class="lang-tag vi">VI</span>
+        <h4>TẠI SAO CẦN</h4>
+        <ul>
+          <li>Ảnh thực phẩm alone không đủ để truyền <strong>bối cảnh văn hoá Việt</strong></li>
+          <li>Illustration là lớp visual bổ sung — nhẹ nhàng, scale được mọi nơi, dùng trên packaging / social / POS / recipe cards</li>
+          <li>Japan Brandbook đã dùng illustration thành công → Vietnam làm tương tự với <strong>ngôn ngữ hình ảnh Việt Nam</strong></li>
+        </ul>
+        <hr>
+        <h4>STYLE</h4>
+        <ul>
+          <li><strong>Line drawing, minimal</strong> — nét đơn giản, sạch</li>
+          <li><strong>Màu:</strong> Outline đen (#1A1A1A) + accent Salmon Orange duy nhất — không thêm màu khác</li>
+          <li><strong>Yếu tố bắt buộc:</strong> Mỗi illustration phải có tay người hoặc hành động — thể hiện sự chăm sóc</li>
+          <li><strong>Tone:</strong> Simple – Warm – Đời thường</li>
+        </ul>
+      </div>
+      <div class="bi-en">
+        <span class="lang-tag en">EN</span>
+        <h4>WHY NEEDED</h4>
+        <ul>
+          <li>Food photography alone can't convey <strong>Vietnamese cultural context</strong></li>
+          <li>Illustration is a supplementary visual layer — light, scalable everywhere, usable on packaging / social / POS / recipe cards</li>
+          <li>Japan Brandbook did this successfully → Vietnam does the same with <strong>Vietnamese visual language</strong></li>
+        </ul>
+        <hr>
+        <h4>STYLE</h4>
+        <ul>
+          <li><strong>Line drawing, minimal</strong> — clean, simple strokes</li>
+          <li><strong>Color:</strong> Black outline + Salmon Orange accent only — no additional colors</li>
+          <li><strong>Required element:</strong> Every illustration must include human hand or action — expressing care</li>
+          <li><strong>Tone:</strong> Simple – Warm – Everyday</li>
+        </ul>
+      </div>
+    </div>
+
+    <h4 style="margin-bottom:12px;">4 NHÓM ICON — 28 ICONS TỔNG · 4 ICON GROUPS — 28 TOTAL</h4>
+    <div class="icon-groups">
+      <div class="icon-group">
+        <div class="icon-group-header">Nhóm 1 — Món ăn Việt từ cá hồi <span>(8 icons)</span></div>
+        <div class="icon-group-body">Nồi kho cá hồi · Chảo áp chảo khói nhẹ · Cá hồi nướng giấy bạc · Tô cháo cá hồi · Tô canh chua · Tô bún cá hồi · Dĩa cơm cá hồi · Nồi lẩu đang sôi<br><br><em style="color:var(--gray-400);">Vietnamese salmon dishes: braised pot · pan-sear · foil bake · congee bowl · sour soup · salmon noodle bowl · rice plate · hotpot</em></div>
+      </div>
+      <div class="icon-group">
+        <div class="icon-group-header">Nhóm 2 — Bối cảnh gia đình Việt <span>(6 icons)</span></div>
+        <div class="icon-group-body">Mâm cơm nhìn từ trên · Tay mẹ đơm cơm · Trẻ nhỏ cầm đũa ăn cháo · Silhouette cả nhà quanh bàn · Mẹ nâng tô cháo cho con · Bữa lẩu cuối tuần<br><br><em style="color:var(--gray-400);">Vietnamese family context: overhead meal tray · mom serving rice · child with chopsticks · family silhouette · mom feeding child · weekend hotpot</em></div>
+      </div>
+      <div class="icon-group">
+        <div class="icon-group-header">Nhóm 3 — Hành vi mua &amp; chuẩn bị <span>(6 icons)</span></div>
+        <div class="icon-group-body">Tay scan QR trên bao bì · Giỏ siêu thị có gói cá hồi · Tay lấy cá từ tủ lạnh · Tô ướp gia vị · Rã đông dưới vòi lạnh · Tay thái cá trên thớt<br><br><em style="color:var(--gray-400);">Purchase &amp; prep behavior: QR scan · shopping basket · fridge retrieval · marinating bowl · thawing under cold tap · slicing on cutting board</em></div>
+      </div>
+      <div class="icon-group">
+        <div class="icon-group-header">Nhóm 4 — Vật dụng Việt đặc trưng <span>(8 icons)</span></div>
+        <div class="icon-group-body">Đôi đũa tre · Bát sứ trắng viền xanh · Nồi cơm điện · Mâm nhôm/inox · Chai nước mắm · Rổ tre rau thơm · Bếp ga đôi · Chảo gang<br><br><em style="color:var(--gray-400);">Vietnamese kitchen items: bamboo chopsticks · blue-rim ceramic bowl · rice cooker · metal tray · fish sauce bottle · herb basket · double gas stove · cast iron pan</em></div>
+      </div>
+    </div>
+
+    <div style="margin-top:20px;padding:16px 20px;background:var(--gray-50);border:1px solid var(--gray-200);border-radius:10px;font-size:13px;">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+        <div>
+          <p style="color:#1A7A4A;font-weight:700;margin-bottom:6px;">✓ Dùng</p>
+          <ul style="font-size:12px;color:var(--gray-600);">
+            <li>Dùng như accent bổ sung cho ảnh thực phẩm</li>
+            <li>Tối đa 2–3 icons / khung bố cục</li>
+            <li>Ứng dụng: recipe steps, packaging side panels, social posts, POS</li>
+          </ul>
+        </div>
+        <div>
+          <p style="color:#C0392B;font-weight:700;margin-bottom:6px;">✕ Không dùng</p>
+          <ul style="font-size:12px;color:var(--gray-600);">
+            <li>Không đè lên ảnh sản phẩm chính</li>
+            <li>Không tự thêm màu ngoài đen + salmon orange</li>
+            <li>Không deform hay thay đổi tỷ lệ</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ S17 — SOCIAL MEDIA ══ -->
+<section id="s17" class="slide">
+  <div class="slide-header">
+    <span class="slide-num">17</span>
+    <div>
+      <span class="slide-section-tag">Applications</span>
+      <div class="slide-headline-vi">Định hướng nội dung — Social Media &amp; TikTok.</div>
+      <div class="slide-headline-en">Content Direction — Social Media &amp; TikTok.</div>
+    </div>
+  </div>
+  <div class="slide-body">
+    <div style="background:var(--cream);border:1px solid rgba(224,112,69,0.2);border-radius:10px;padding:16px 20px;margin-bottom:24px;">
+      <h4 style="margin-bottom:10px;">NGUYÊN TẮC CHUNG · GENERAL PRINCIPLES</h4>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;font-size:13px;">
+        <ul>
+          <li>Ưu tiên <strong>cá hồi đã nấu chín</strong> — không đăng raw fillet/sashimi là main visual</li>
+          <li>Bối cảnh: <strong>bếp Việt, bàn ăn Việt</strong> — không phải plating nhà hàng</li>
+          <li>Nhân vật: <strong>người Việt thật</strong> — không dùng model Nhật/Hàn/Tây</li>
+          <li>Ánh sáng: <strong>tự nhiên, ấm</strong> — không cold studio light</li>
+        </ul>
+        <ul>
+          <li>Cooked salmon as priority visual</li>
+          <li>Vietnamese kitchen/table setting</li>
+          <li>Real Vietnamese people only</li>
+          <li>Natural warm lighting</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card-grid card-grid-3">
+      <div class="card">
+        <span class="card-tag">FORMAT 1 — Recipe Post (Facebook / Instagram)</span>
+        <p><strong>Headline:</strong> Tên món thân quen — <em>"Cá hồi kho gừng — 15 phút, cả nhà khen ngon"</em></p>
+        <p><strong>Visual:</strong> Món chín bốc khói nhẹ, tay đang gắp, bát cơm trắng — ánh sáng ấm</p>
+        <p><strong>Overlay:</strong> Icon đồng hồ "15 phút" + 1–2 illustration icons</p>
+        <p><strong>Caption:</strong> Nguyên liệu ngắn + 5 bước tối đa + 1 tip nhỏ + 1 dòng dinh dưỡng</p>
+        <p style="font-size:12px;color:var(--gray-600);font-style:italic;">Cooked dish + 15-min claim + warm Vietnamese setting + illustration accent</p>
+      </div>
+      <div class="card">
+        <span class="card-tag">FORMAT 2 — Mẹ &amp; Con Post (Facebook Groups / Instagram)</span>
+        <p><strong>Headline:</strong> <em>"Cháo cá hồi bí đỏ cho bé 8 tháng — giàu DHA, bé ngủ ngon"</em></p>
+        <p><strong>Visual:</strong> Tô cháo cam vàng đẹp + tay mẹ khuấy — gần gũi, không staged</p>
+        <p><strong>Caption:</strong> Tuổi bé phù hợp + khẩu phần + cách nấu + 1 fact DHA/Omega-3</p>
+        <p><strong>Tone:</strong> Mẹ chia sẻ với mẹ — không phải brand nói với người dùng</p>
+        <p style="font-size:12px;color:var(--gray-600);font-style:italic;">Salmon congee + DHA facts + mother's hands + peer-to-peer tone</p>
+      </div>
+      <div class="card">
+        <span class="card-tag">FORMAT 3 — TikTok / Reels (≤60 giây)</span>
+        <p><strong>Hook 3 giây đầu:</strong> <em>"12 phút nấu cá hồi kho gừng cho cả nhà!"</em> — hoặc show thành phẩm ngay</p>
+        <p><strong>POV:</strong> Tay nấu từ trên — không cần show mặt</p>
+        <p><strong>Audio:</strong> Nhạc nền nhẹ, vui — không ambient chậm</p>
+        <p><strong>Text overlay:</strong> Mỗi bước 3–4 chữ</p>
+        <p><strong>Kết:</strong> Show cả nhà ăn / con ăn / bát sạch</p>
+        <p style="font-size:12px;color:var(--gray-600);font-style:italic;">Hands-only POV + fast pacing + family finish shot</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ S18 — IN-STORE & POS ══ -->
+<section id="s18" class="slide">
+  <div class="slide-header">
+    <span class="slide-num">18</span>
+    <div>
+      <span class="slide-section-tag">Applications</span>
+      <div class="slide-headline-vi">Tại điểm bán, AquaChile không chỉ hiện diện — mà giáo dục và xây niềm tin.</div>
+      <div class="slide-headline-en">At point of sale, AquaChile doesn't just appear — it educates and builds trust.</div>
+    </div>
+  </div>
+  <div class="slide-body">
+    <div class="bi" style="margin-bottom:24px;">
+      <div class="bi-vi">
+        <span class="lang-tag vi">VI</span>
+        <h4>BỐI CẢNH</h4>
+        <p>84,6% người Việt coi trọng truy xuất nguồn gốc — nhưng hầu hết không biết cách kiểm tra. POS phải làm 2 việc đồng thời: <strong>giáo dục nhanh</strong> (đây là cái gì, tốt thế nào) + <strong>tạo niềm tin ngay</strong> (có thể kiểm tra được).</p>
+      </div>
+      <div class="bi-en">
+        <span class="lang-tag en">EN</span>
+        <h4>CONTEXT</h4>
+        <p>84.6% value traceability but most don't know how to verify it. POS must simultaneously: <strong>educate quickly</strong> (what is this, how good is it) + <strong>build trust immediately</strong> (it can be verified).</p>
+      </div>
+    </div>
+
+    <div class="pos-grid" style="margin-bottom:24px;">
+      <div class="pos-item">
+        <div class="pos-item-header">POS ITEM 1 — Shelf Talker (A6)</div>
+        <div class="pos-item-body">
+          <p><strong>VI:</strong> Gắn ngay trên quầy lạnh, nhìn thấy từ xa.</p>
+          <ul>
+            <li>Logo → <em>"Cá hồi Chile · Nuôi tại Patagonia"</em></li>
+            <li>3 claim badges: <em>"Giàu Omega-3 · Không kháng sinh · Truy xuất được"</em></li>
+            <li>QR code + <em>"Scan để xem nguồn gốc"</em></li>
+            <li>Màu: Salmon Orange header + White body</li>
+          </ul>
+          <p style="font-size:12px;color:var(--gray-600);font-style:italic;margin-top:8px;">EN: Logo + Chilean origin + 3 quick claims + QR traceability — visible from distance</p>
+        </div>
+      </div>
+      <div class="pos-item">
+        <div class="pos-item-header">POS ITEM 2 — Recipe Card (A5, 2 mặt)</div>
+        <div class="pos-item-body">
+          <p><strong>VI:</strong> Đặt cạnh sản phẩm để khách tự lấy.</p>
+          <ul>
+            <li>Mặt trước: Ảnh món chín full bleed + tên món + <em>"Dễ làm · 15 phút"</em></li>
+            <li>Mặt sau: 5 bước nấu ngắn gọn + gia vị + 1 tip + logo nhỏ + QR</li>
+            <li>Step-by-step dùng icons Vietnam Illustration System</li>
+            <li>Tone: như người bạn chia sẻ công thức</li>
+          </ul>
+          <p style="font-size:12px;color:var(--gray-600);font-style:italic;margin-top:8px;">EN: Cooked dish hero + 5-step recipe using Vietnam Illustration System + peer tone</p>
+        </div>
+      </div>
+      <div class="pos-item">
+        <div class="pos-item-header">POS ITEM 3 — In-store Banner / Rollup</div>
+        <div class="pos-item-body">
+          <p><strong>VI:</strong></p>
+          <ul>
+            <li>Visual: Bữa cơm gia đình Việt — cá hồi nấu chín trên mâm — ánh sáng ấm</li>
+            <li>Headline: <em>"Bữa cơm đủ đầy với cá hồi Chile"</em></li>
+            <li>Sub: <em>"Giàu Omega-3 · Dễ nấu · Truy xuất nguồn gốc"</em></li>
+            <li>QR code + logo chứng nhận</li>
+          </ul>
+          <p style="font-size:12px;color:var(--gray-600);font-style:italic;margin-top:8px;">EN: Vietnamese family meal visual (cooked salmon) + key claims + QR — no sashimi imagery</p>
+        </div>
+      </div>
+    </div>
+
+    <h4 style="margin-bottom:12px;">TỪ DRAFT ĐẾN THỰC THI · FROM DRAFT TO EXECUTION</h4>
+    <div style="overflow-x:auto;">
+      <table class="roadmap-table">
+        <thead><tr><th>Bước</th><th>Nội dung</th><th>Output</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>Review &amp; duyệt nội dung draft này · Review &amp; approve this draft</td><td>Feedback list</td></tr>
+          <tr><td>2</td><td>Chỉnh sửa theo feedback — finalize nội dung · Revise and finalize content</td><td>Draft v3 approved</td></tr>
+          <tr><td>3</td><td>Brief illustrator vẽ Vietnam Illustration System (28 icons) · Brief illustrator</td><td>Icon set hoàn chỉnh</td></tr>
+          <tr><td>4</td><td>Design visual cho từng slide — beautify deck · Visual design all slides</td><td>Brandbook PDF final</td></tr>
+          <tr><td>5</td><td>Thiết kế mockup packaging 3 tiers · Packaging mockups</td><td>Packaging mockups</td></tr>
+          <tr><td>6</td><td>Produce POS materials (shelf talker · recipe card · banner)</td><td>Print-ready files</td></tr>
+          <tr><td>7</td><td>Brief agency Social/TikTok content direction</td><td>Content brief</td></tr>
+          <tr><td>8</td><td>Phát hành nội bộ + training đội ngũ · Internal release + team training</td><td>Training session</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div>
+    <div class="footer-brand">AQUACHILE VIETNAM BRANDBOOK</div>
+    <div class="footer-meta">Draft v3.0 · Song ngữ Việt – English · Tháng 3/2026 · 18 Slides · Chưa beautify — nội dung để duyệt</div>
+  </div>
+  <span class="footer-draft">INTERNAL REVIEW ONLY</span>
+</footer>
+
+</body>
+</html>
